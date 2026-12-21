@@ -13,6 +13,7 @@ Static website for **Passage Doors Entertainment** and **LIL-Θ (Lilith), Ghosts
 | `/lilith/author.html` | Author bio and socials |
 | `assets/` | Shared CSS, JS, logo, favicon |
 | `CNAME` | Custom domain (passagedoors.com) |
+| `sitemap.xml`, `robots.txt` | Search engine files |
 
 ## Downloads
 

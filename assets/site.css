@@ -146,3 +146,13 @@ blockquote{margin:0;padding:1.5rem 2rem;border-left:2px solid var(--gold-dim);ba
 .site-foot ul{list-style:none;padding:0;margin:0;display:flex;gap:1.2rem;flex-wrap:wrap}
 .site-foot a{color:var(--muted)}
 .site-foot a:hover{color:var(--gold-hi)}
+
+/* lyrics fold-out */
+.lyrics{margin:0 0 .9rem;border-top:1px solid var(--line);padding-top:.6rem}
+.lyrics summary{cursor:pointer;font-family:var(--display);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);list-style:none}
+.lyrics summary::-webkit-details-marker{display:none}
+.lyrics summary::before{content:"+ ";color:var(--gold-dim)}
+.lyrics[open] summary::before{content:"\2212  "}
+.lyrics p{font-size:1.02rem;line-height:1.55;margin:.8rem 0 0;color:var(--text)}
+.lyrics .dir{color:var(--muted);font-size:.92em}
+.author-photo{max-width:360px;border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.6)}
