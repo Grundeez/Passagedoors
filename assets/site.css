@@ -156,3 +156,5 @@ blockquote{margin:0;padding:1.5rem 2rem;border-left:2px solid var(--gold-dim);ba
 .lyrics p{font-size:1.02rem;line-height:1.55;margin:.8rem 0 0;color:var(--text)}
 .lyrics .dir{color:var(--muted);font-size:.92em}
 .author-photo{max-width:360px;border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.6)}
+blockquote.excerpt{font-style:normal;font-size:1.22rem;line-height:1.75}
+blockquote.excerpt p:first-child{font-style:italic;font-size:1.4rem;color:var(--gold-hi)}
