@@ -11,6 +11,7 @@ Static website for **Passage Doors Entertainment** and **LIL-Θ (Lilith), Ghosts
 | `/lilith/book.html` | Synopsis, trilogy, excerpt, order links |
 | `/lilith/soundtrack.html` | 13 tracks with YouTube videos, downloads, credits |
 | `/lilith/author.html` | Author bio and socials |
+| `/fiddle-crab-dance/` | The Fiddle Crab Dance children's book page |
 | `assets/` | Shared CSS, JS, logo, favicon |
 | `CNAME` | Custom domain (passagedoors.com) |
 | `sitemap.xml`, `robots.txt` | Search engine files |
