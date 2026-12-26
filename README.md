@@ -7,8 +7,7 @@ Static website for **Passage Doors Entertainment** and **LIL-Θ (Lilith), Ghosts
 | Path | Page |
 |---|---|
 | `/` (`index.html`) | Passage Doors front page with the Books & Music grid |
-| `/lilith/` | LIL-Θ (Lilith) home |
-| `/lilith/book.html` | Synopsis, trilogy, excerpt, order links |
+| `/lilith/` | LIL-Θ (Lilith) main book page: synopsis, trilogy, excerpt, order links, soundtrack and podcast teasers |
 | `/lilith/soundtrack.html` | 13 tracks with YouTube videos, downloads, credits |
 | `/lilith/podcast.html` | Deep Dive with Alana & Jared podcast episodes |
 | `/lilith/author.html` | Author bio and socials |
