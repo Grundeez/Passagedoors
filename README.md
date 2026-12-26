@@ -10,6 +10,7 @@ Static website for **Passage Doors Entertainment** and **LIL-Θ (Lilith), Ghosts
 | `/lilith/` | LIL-Θ (Lilith) home |
 | `/lilith/book.html` | Synopsis, trilogy, excerpt, order links |
 | `/lilith/soundtrack.html` | 13 tracks with YouTube videos, downloads, credits |
+| `/lilith/podcast.html` | Deep Dive with Alana & Jared podcast episodes |
 | `/lilith/author.html` | Author bio and socials |
 | `/fiddle-crab-dance/` | The Fiddle Crab Dance children's book page |
 | `assets/` | Shared CSS, JS, logo, favicon |
