@@ -21,9 +21,9 @@ Static website for **Passage Doors Entertainment** and **LIL-Θ (Lilith), Ghosts
 
 Album files are **not** stored in this repo. They're attached to the GitHub Release `soundtrack-v1` with these exact file names, which the Soundtrack page links to:
 
-- `Lilith-Soundtrack-MP3.zip`
-- `Lilith-Soundtrack-Booklet.pdf`
-- `Lilith-Soundtrack-Full-Album.mp4`
+- `Lilith-Soundtrack-MP3.1.zip`
+- `Lilith-Soundtrack-Booklet.3.pdf`
+- `Lilith-Soundtrack-Full-Album.1.mp4`
 
 ## Placeholders
 
