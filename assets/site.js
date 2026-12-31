@@ -5,7 +5,8 @@ document.addEventListener('DOMContentLoaded',function(){
   document.querySelectorAll('[data-yt]').forEach(function(b){
     b.addEventListener('click',function(){
       var id=b.getAttribute('data-yt'),f=document.createElement('iframe');
-      f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+      var l=b.getAttribute('data-list');
+      f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0'+(l?'&list='+encodeURIComponent(l):'');
       f.title=b.getAttribute('aria-label')||'YouTube video';
       f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
       f.allowFullscreen=true;b.parentNode.replaceChild(f,b);
